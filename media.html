@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>媒体中心 - 风旅纪元</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="风旅纪元首页">
+        <span class="brand-mark">A</span>
+        <span>风旅纪元</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="news.html">新闻</a>
+        <a href="characters.html">角色</a>
+        <a href="world.html">世界</a>
+        <a class="active" href="media.html">媒体</a>
+      </nav>
+      <a class="top-download" href="download.html">下载</a>
+      <button class="menu-button" type="button" aria-label="打开导航">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="sub-hero compact">
+        <img src="assets/region.png" alt="" />
+        <div class="sub-hero-copy">
+          <p class="eyebrow">Media</p>
+          <h1>媒体中心</h1>
+          <p>收录壁纸、场景图、角色图与预告影像。</p>
+        </div>
+      </section>
+
+      <section class="content-band">
+        <div class="media-feature">
+          <div class="mock-player">
+            <img src="assets/hero.png" alt="风旅纪元PV预览" />
+            <span class="large-play" aria-hidden="true"></span>
+          </div>
+          <div>
+            <p class="section-kicker">Trailer</p>
+            <h2>启程PV：云海之上</h2>
+            <p>从云环高地到月潮港，风脉重新流动的第一段旅程已经展开。</p>
+            <button class="ghost-button inline" type="button" data-trailer>
+              <span class="play-icon" aria-hidden="true"></span>
+              观看PV
+            </button>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <p>Gallery</p>
+          <h2>官方图集</h2>
+        </div>
+        <div class="gallery-grid">
+          <a href="assets/hero.png" aria-label="查看云环高地壁纸">
+            <img src="assets/hero.png" alt="云环高地壁纸" />
+            <span>云环高地</span>
+          </a>
+          <a href="assets/character.png" aria-label="查看洛因角色图">
+            <img src="assets/character.png" alt="洛因角色图" />
+            <span>洛因角色图</span>
+          </a>
+          <a href="assets/ilena.png" aria-label="查看伊莱娜角色图">
+            <img src="assets/ilena.png" alt="伊莱娜角色图" />
+            <span>伊莱娜角色图</span>
+          </a>
+          <a href="assets/lanshuo.png" aria-label="查看岚朔角色图">
+            <img src="assets/lanshuo.png" alt="岚朔角色图" />
+            <span>岚朔角色图</span>
+          </a>
+          <a href="assets/sereya.png" aria-label="查看赛蕾娅角色图">
+            <img src="assets/sereya.png" alt="赛蕾娅角色图" />
+            <span>赛蕾娅角色图</span>
+          </a>
+          <a href="assets/noviel.png" aria-label="查看诺维尔角色图">
+            <img src="assets/noviel.png" alt="诺维尔角色图" />
+            <span>诺维尔角色图</span>
+          </a>
+          <a href="assets/character-story.png" aria-label="查看洛因故事图">
+            <img src="assets/character-story.png" alt="洛因故事图" />
+            <span>洛因故事图</span>
+          </a>
+          <a href="assets/region.png" aria-label="查看月潮港场景">
+            <img src="assets/region.png" alt="月潮港场景" />
+            <span>月潮港</span>
+          </a>
+          <a href="assets/event-clean.png" aria-label="查看晶灯巡游场景">
+            <img src="assets/event-clean.png" alt="晶灯巡游场景" />
+            <span>晶灯巡游</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <div class="trailer-modal" data-modal hidden>
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-label="风旅纪元PV">
+        <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+        <div class="mock-player">
+          <img src="assets/hero.png" alt="" />
+          <span class="large-play" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <strong>风旅纪元</strong>
+      <p>原创演示页面。图片均为本项目生成素材。</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
