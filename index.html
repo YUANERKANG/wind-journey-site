@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>风旅纪元 - 官方站</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="intro-active">
+    <div class="intro-gate" data-intro-gate aria-label="星环启程入口">
+      <img class="intro-gate__image" src="assets/intro-gate.png" alt="" />
+      <div class="intro-gate__veil"></div>
+      <div class="intro-particles" data-intro-particles aria-hidden="true"></div>
+      <div class="intro-orbit" aria-hidden="true">
+        <span></span>
+      </div>
+      <div class="intro-copy">
+        <p>Starwake</p>
+        <h1>风旅纪元</h1>
+        <button class="intro-enter" type="button" data-enter-site>
+          <span aria-hidden="true"></span>
+          启程
+        </button>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="风旅纪元首页">
+        <span class="brand-mark">A</span>
+        <span>风旅纪元</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a class="active" href="index.html">首页</a>
+        <a href="news.html">新闻</a>
+        <a href="characters.html">角色</a>
+        <a href="world.html">世界</a>
+        <a href="media.html">媒体</a>
+      </nav>
+      <a class="top-download" href="download.html">下载</a>
+      <button class="menu-button" type="button" aria-label="打开导航">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="风旅纪元">
+        <img class="hero-bg" src="assets/hero.png" alt="" />
+        <div class="hero-vignette"></div>
+        <div class="hero-content">
+          <p class="eyebrow">开放世界幻想冒险</p>
+          <h1>风旅纪元</h1>
+          <p class="tagline">云海之上，启程远方</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="download.html">
+              <span class="button-icon" aria-hidden="true">↓</span>
+              立即下载
+            </a>
+            <button class="ghost-button" type="button" data-trailer>
+              <span class="play-icon" aria-hidden="true"></span>
+              观看PV
+            </button>
+          </div>
+        </div>
+        <div class="platforms" aria-label="下载平台">
+          <a href="download.html#windows">Windows</a>
+          <a href="download.html#ios">iOS</a>
+          <a href="download.html#android">Android</a>
+          <a href="download.html#playstation">PlayStation</a>
+        </div>
+        <a class="scroll-cue" href="#news" aria-label="继续浏览">
+          <span></span>
+        </a>
+      </section>
+
+      <section class="news-section" id="news">
+        <div class="section-heading">
+          <p>Latest</p>
+          <h2>新闻资讯</h2>
+        </div>
+        <div class="news-layout">
+          <article class="featured-news">
+            <img src="assets/event-clean.png" alt="秋日林间庆典活动场景" />
+            <div>
+              <span>活动</span>
+              <h3>「晶灯巡游」限时活动开启</h3>
+              <p>沿着枫叶铺成的街道收集晶灯碎片，兑换限定名片、培养素材与旅途纪念。</p>
+              <a class="text-link" href="news.html">查看详情</a>
+            </div>
+          </article>
+          <div class="news-panel">
+            <div class="tabs" role="tablist" aria-label="新闻分类">
+              <button class="active" type="button" data-tab="latest">最新</button>
+              <button type="button" data-tab="notice">公告</button>
+              <button type="button" data-tab="event">活动</button>
+            </div>
+            <ul class="news-list" data-news-list></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="character-section" id="character">
+        <img class="character-art" src="assets/character.png" alt="洛因角色立绘" />
+        <div class="character-copy">
+          <p class="section-kicker">Character</p>
+          <h2>洛因</h2>
+          <p class="character-title">逐风测绘师</p>
+          <p>
+            以星盘丈量云海的年轻旅人，能听见山谷中未停息的风声。旅途越远，他手中的罗盘便越明亮。
+          </p>
+          <div class="character-meta">
+            <span>元素：风</span>
+            <span>武器：法器</span>
+            <span>地区：云环高地</span>
+          </div>
+          <div class="character-switcher" aria-label="角色切换">
+            <button class="active" type="button">洛因</button>
+            <button type="button">伊莱娜</button>
+            <button type="button">岚朔</button>
+            <button type="button">赛蕾娅</button>
+            <button type="button">诺维尔</button>
+          </div>
+          <a class="text-link" href="characters.html">进入角色档案</a>
+        </div>
+      </section>
+
+      <section class="world-section" id="world">
+        <img src="assets/region.png" alt="月潮港夜景" />
+        <div class="world-copy">
+          <p class="section-kicker">World</p>
+          <h2>月潮港</h2>
+          <p>
+            被银月与潮汐守护的海港城邦，运河穿过白石桥廊。夜色降临时，千盏暖灯随风升起。
+          </p>
+          <a class="text-link" href="world.html">探索区域</a>
+        </div>
+      </section>
+
+      <section class="media-section" id="media">
+        <div class="section-heading">
+          <p>Media</p>
+          <h2>视听档案</h2>
+        </div>
+        <div class="media-grid">
+          <article>
+            <img src="assets/hero.png" alt="云环高地远景" />
+            <span>壁纸</span>
+            <h3>云环高地</h3>
+          </article>
+          <article>
+            <img src="assets/region.png" alt="月潮港夜景" />
+            <span>场景</span>
+            <h3>月潮港夜航</h3>
+          </article>
+          <article>
+            <img src="assets/event-clean.png" alt="晶灯巡游活动场景" />
+            <span>活动</span>
+            <h3>晶灯巡游</h3>
+          </article>
+        </div>
+        <div class="section-action">
+          <a class="text-link" href="media.html">浏览全部媒体</a>
+        </div>
+      </section>
+    </main>
+
+    <div class="trailer-modal" data-modal hidden>
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-label="风旅纪元PV">
+        <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+        <div class="mock-player">
+          <img src="assets/hero.png" alt="" />
+          <span class="large-play" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <strong>风旅纪元</strong>
+      <p>原创演示页面。页面布局参考开放世界游戏官网的视觉结构，图片均为本项目生成素材。</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
